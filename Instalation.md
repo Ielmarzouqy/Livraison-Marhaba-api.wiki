@@ -6,7 +6,10 @@ First clone the repository, following this command:
 git clone https://github.com/Ielmarzouqy/Livraison-Marhaba-api
 
 Navigate to the server folder
-cd ./Livraison-Marhaba-api
-   3. Install dependencies:
+
+``cd ./Livraison-Marhaba-api``
+
+
+3. Install dependencies:
 
 npm install
