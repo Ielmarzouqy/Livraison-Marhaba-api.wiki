@@ -1,9 +1,13 @@
 Here are the main dependencies used in this project:
 
-## bcryptjs: Password hashing library.
-## cors: Middleware for enabling Cross-Origin Resource Sharing.
-## dotenv: Module for loading environment variables from a .env file.
-## express: Web application framework for Node.js.
+## bcryptjs:
+ Password hashing library.
+## cors:
+ Middleware for enabling Cross-Origin Resource Sharing.
+## dotenv:
+ Module for loading environment variables from a .env file.
+## express:
+ Web application framework for Node.js.
 ## jsonwebtoken: JSON Web Token (JWT) library for user authentication.
 ## mongoose: MongoDB object modeling tool.
 ## nodemailer: Library for sending email.
