@@ -1,7 +1,6 @@
 Here are the main dependencies used in this project:
 
-## bcryptjs:
- Password hashing library.
+ **bcryptjs**: Password hashing library.
 ## cors:
  Middleware for enabling Cross-Origin Resource Sharing.
 ## dotenv:
